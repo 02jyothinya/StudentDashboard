@@ -1,14 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="cc276d30-a9a4-4677-99b5-944f92122036" name="Changes" comment="" />
+    <list default="true" id="cc276d30-a9a4-4677-99b5-944f92122036" name="Changes" comment="initial commit">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0026866070318214" />
+      <entry key="MS500" value="1.329173573212028" />
+      <entry key="S2" value="2.37679775453154" />
+      <entry key="S5" value="3.146872882694066" />
+      <entry key="S10" value="3.5285411058349756" />
+      <entry key="S30" value="3.898545450538391" />
+      <entry key="S60" value="4.181478965018302" />
+      <entry key="M2" value="4.646113321473253" />
+      <entry key="M5" value="5.903746629470638" />
+      <entry key="M10" value="7.017003379807804" />
+      <entry key="M15" value="7.554070730558543" />
+      <entry key="M30" value="8.206366882735633" />
+      <entry key="H1" value="8.583665768422577" />
+      <entry key="H2" value="8.786700749575914" />
+      <entry key="H4" value="8.892034308448245" />
+      <entry key="D1" value="8.981820057560356" />
+      <entry key="W1" value="8.997398280627781" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9226257980430115" />
+      <entry key="MS500" value="1.306544666642071" />
+      <entry key="S2" value="2.367386791636944" />
+      <entry key="S5" value="3.1421748850812605" />
+      <entry key="S10" value="3.52596941354139" />
+      <entry key="S30" value="3.8976162143509083" />
+      <entry key="S60" value="4.18098241573423" />
+      <entry key="M2" value="4.645806322186168" />
+      <entry key="M5" value="5.903518317419725" />
+      <entry key="M10" value="7.016837158322674" />
+      <entry key="M15" value="7.553942766943849" />
+      <entry key="M30" value="8.20629238094825" />
+      <entry key="H1" value="8.583625454903409" />
+      <entry key="H2" value="8.786679766247063" />
+      <entry key="H4" value="8.892023602057407" />
+      <entry key="D1" value="8.981818242629648" />
+      <entry key="W1" value="8.997398020594831" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 2,
@@ -25,6 +96,11 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
@@ -42,11 +118,24 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1795701836086</updated>
-      <workItem from="1795701837308" duration="8000" />
+      <workItem from="1795701837308" duration="790000" />
     </task>
+    <task id="LOCAL-00001" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1795702116258</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795702116258</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
   </component>
 </project>
