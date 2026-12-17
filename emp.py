@@ -1,14 +1,45 @@
 import pandas as pd
-# Create employee dataset
+
 data ={
-    "EmpID": [101,102,103,104,105],
-    "EmpName": ["Ravi","Priya","Kiran","Sita","Arun"],
-    "Salary": [25000,35000,40000,30000,45000]
+
+    "EmpID " : [101,102,103,104,105],
+    "EmpName" :["hami","chinnu","navs","nandz","karima"],
+    "Salary" :[25000,35000,45000,5000,69000]
+
 }
-# Convert into DataFrame
-df = pd.DataFrame(data)
-# Display dataset
+
+df=pd.DataFrame(data)
+
 print(df)
-# Save dataset into CSV file
-df.to_csv( "emp1.csv",index=False)
+
+df.to_csv("emp.csv",index=False)
+
 print("Dataset created successfully")
+
+
+df=pd.read_csv("emp.csv")
+
+new_record={
+    "EmpID" : 106,
+    "EmpName" : "hami",
+    "Salary" : None
+}
+
+df.loc[len(df)]=new_record
+
+df.to_csv("emp.csv",index=False)
+
+print(df)
+print("New employee record created successfully")
+
+
+df=pd.read_csv("emp.csv")
+
+df["Salary"] =df["Salary"].fillna(40000)
+
+df.to_csv("emp.csv",index=False)
+print("\nAfter filling missing values:")
+
+print(df)
+
+print("\nMissing values filled successfully")
