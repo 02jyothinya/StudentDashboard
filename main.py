@@ -3,7 +3,8 @@ from datetime import datetime
 import csv
 import json
 import pandas as pd
-
+import numpy as np
+print(np.__version__)
 
 # File names
 JSON_FILE = "students.json"
